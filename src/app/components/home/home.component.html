@@ -1,0 +1,102 @@
+<div class="container py-5">
+  <div class="text-center mb-5">
+    <div class="display-1 mb-3 text-primary">
+      <i class="fas fa-user-graduate"></i>
+    </div>
+    <h1 class="display-5 fw-bold">Student Management System</h1>
+    <p class="lead text-muted mx-auto" style="max-width: 550px">
+      A simple and easy way to manage your students — view, add, edit, and
+      delete student records all in one place.
+    </p>
+    <a routerLink="/students" class="btn btn-primary btn-lg mt-2">
+      Get Started <i class="fas fa-arrow-right ms-2"></i>
+    </a>
+  </div>
+  <hr class="mb-5" />
+  <h4 class="text-center fw-bold mb-4">What can you do?</h4>
+  <div class="row g-4 mb-5">
+    <div class="col-md-3">
+      <div class="card h-100 border-0 shadow-sm text-center p-3">
+        <div class="fs-1 mb-3 text-secondary">
+          <i class="fas fa-list-ul"></i>
+        </div>
+        <h5 class="fw-bold">View Students</h5>
+        <p class="text-muted small">
+          Browse all enrolled students in a clean table with their ID, name,
+          department, level and GPA .
+        </p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card h-100 border-0 shadow-sm text-center p-3">
+        <div class="fs-1 mb-3 text-success">
+          <i class="fas fa-user-plus"></i>
+        </div>
+        <h5 class="fw-bold">Add Students</h5>
+        <p class="text-muted small">
+          Enroll new students by filling in their personal, contact, and
+          academic information.
+        </p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card h-100 border-0 shadow-sm text-center p-3">
+        <div class="fs-1 mb-3 text-warning">
+          <i class="fas fa-user-edit"></i>
+        </div>
+        <h5 class="fw-bold">Edit Students</h5>
+        <p class="text-muted small">
+          Update any student's information directly from their profile page at
+          any time.
+        </p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card h-100 border-0 shadow-sm text-center p-3">
+        <div class="fs-1 mb-3 text-danger">
+          <i class="fas fa-user-minus"></i>
+        </div>
+        <h5 class="fw-bold">Delete Students</h5>
+        <p class="text-muted small">
+          Remove students from the system with a single click directly from the
+          students table.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="card border-0 bg-light p-4 mb-5">
+    <h5 class="fw-bold mb-3">
+      <i class="fas fa-magnifying-glass me-2"></i> Search & Filter
+    </h5>
+    <div class="row g-3">
+      <div class="col-md-6 d-flex gap-3">
+        <span class="fs-4 text-primary"><i class="fas fa-search"></i></span>
+        <div>
+          <h6 class="fw-bold mb-1">Search by Name</h6>
+          <p class="text-muted small mb-0">
+            Type any student's name in the search bar to instantly filter the
+            table.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-6 d-flex gap-3">
+        <span class="fs-4 text-primary"><i class="fas fa-university"></i></span>
+        <div>
+          <h6 class="fw-bold mb-1">Filter by Department</h6>
+          <p class="text-muted small mb-0">
+            Use the dropdown to show only students from a specific department.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="text-center">
+    <h5 class="fw-bold mb-3">Quick Links</h5>
+    <a routerLink="/students" class="btn btn-outline-primary me-4">
+      <i class="fas fa-users me-1"></i> View All Students
+    </a>
+    <a routerLink="/add-student" class="btn btn-outline-success">
+      <i class="fas fa-plus me-1"></i> Add New Student
+    </a>
+  </div>
+</div>

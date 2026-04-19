@@ -1,0 +1,30 @@
+<div class="container mt-4">
+  <h2 class="mb-4">Student Management System</h2>
+  <div class="row g-3 mb-4">
+    <div class="col-md-6">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Search by student name..."
+        [(ngModel)]="searchTerm"
+      />
+    </div>
+    <div class="col-md-6">
+      <select class="form-select" [(ngModel)]="selectedDept">
+        <option value="">All Departments</option>
+        <option value="Computer Science">Computer Science</option>
+        <option value="Information Technology">Information Technology</option>
+        <option value="Software Engineering">Software Engineering</option>
+        <option value="Cybersecurity">Cybersecurity</option>
+        <option value="Data Science">Data Science</option>
+      </select>
+    </div>
+  </div>
+  <app-student-table
+    [students]="(filteredStudents$ | async) || []"
+    (deleteStudent)="handleDelete($event)"
+  ></app-student-table>
+  <div *ngIf="(filteredStudents$ | async)?.length === 0" class="alert alert-warning">
+    No students found matching your criteria.
+  </div>
+</div>
